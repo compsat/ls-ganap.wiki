@@ -8,7 +8,7 @@ LS Ganap is an event tracking system for the Loyola Schools of the Ateneo de Man
 
 **Entities**
 
-_Entities pertain to offices and organizations within the Loyola Schools. Offices will have a name, department, description, and a list of subscribers. Orgs will have a name, cluster, and description, and a list of subscribers._
+_Entities pertain to offices and organizations within the Loyola Schools. Offices will have a name, department, description, and a list of subscribers. Orgs will have a name, cluster, description, and a list of subscribers._
 
 * _Creating_ of entity accounts by an admin account
 * _Reading_ of entity account pages for all users
