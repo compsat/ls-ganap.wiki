@@ -10,6 +10,7 @@ _Entities pertain to offices and organizations within the Loyola Schools. Office
 
 * _Creating_ of entity accounts by an admin account
 * _Reading_ of entity account pages for all users
+  * Entities can be subscribed to by users, notifying them of entity account activity
 * _Updating_ of entity account details by admin account or the same entity account
 * _Deleting_ of entity accounts by an admin account or by the same entity account
 
@@ -21,5 +22,6 @@ _Events pertain to events posted and hosted by entities. Events will have a name
   * Actual posting of events will be done on approval by an admin account for orgs; office events will be posted automatically
 * _Reading_ of events for all users
   * Events can be grouped and viewed by date, entity, and tags
+  * Events can be subscribed to by users, notifying them of event activity
 * _Updating_ of events by entity accounts
 * _Deleting_ of events by entity accounts
