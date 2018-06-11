@@ -1,5 +1,3 @@
-# LS Ganap Project Requirements
-
 ## The Project
 
 LS Ganap is an event tracking system for the Loyola Schools of the Ateneo de Manila University developed by the Computer Society of the Ateneo (CompSAt).
