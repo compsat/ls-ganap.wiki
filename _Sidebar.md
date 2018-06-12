@@ -1,4 +1,4 @@
-For the initial deployment of the project, the following features will comprise the minimum viable product (MVP):
+### MVP
 * Home page
 * Browse page
   * _Reading_ events with filtering by entity, date–time, and tag
