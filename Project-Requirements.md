@@ -16,12 +16,12 @@ _Entities pertain to offices and organizations within the Loyola Schools. Office
 
 **Events**
 
-_Events pertain to events posted and hosted by entities. Events will have a name, time, venue, description, promo, tags, and a list of subscribers. They will be associated with the entities that post them._
+_Events pertain to events posted and hosted by entities. Events will have a name, list of date–times, venue, description, promo, tags, and a list of subscribers. They will be associated with the entities that post them._
 
 * _Creating_ of events by entity accounts (offices and orgs)
   * Actual posting of events will be done on approval by an admin account for orgs; office events will be posted automatically
 * _Reading_ of events for all users
-  * Events can be grouped and viewed by date, entity, and tags
+  * Events can be grouped and viewed by date–time, entity, and tags
   * Events can be subscribed to by users, notifying them of event activity
 * _Updating_ of events by entity accounts
 * _Deleting_ of events by entity accounts
