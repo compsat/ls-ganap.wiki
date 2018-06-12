@@ -1,7 +1,9 @@
-For the initial deployment of the project, only features accessible without a user account will be prioritized:
+For the initial deployment of the project, the following features will comprise the minimum viable product (MVP):
 * Home page
 * Browse page
-  * Filtering by entity, date–time, tag
+  * _Reading_ events with filtering by entity, date–time, and tag
 * Entity accounts
-  * Creating events
+  * _Creating_ events
+  * _Updating_ events
+  * _Deleting_ events
   * Approval of org event submissions by an admin
