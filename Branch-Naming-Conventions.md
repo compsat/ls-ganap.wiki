@@ -1,3 +1,9 @@
+_`Written by @tekamoment`_
+
+_`Lifted from github.com/galacemiguel/floorreader.wiki`_
+
+### Rationale
+
 In order to better organize our efforts spread across the project and to have a better overview of what’s being worked on at a time, follow this convention when creating remote branches: **`[type]/[branch-details]`**.
 
 ## Branch types
