@@ -22,10 +22,10 @@ Use this branch type when debugging features that already reside on the `master`
 
 Example: `bugfix/resolve-errant-crashes`
 
-### `optimization`
+### `optimize`
 Similarly, use this type when making improvements (that aren’t bug fixes) to an already-rebased feature.
 
-Examples: `optimization/improve-text-scraping`
+Examples: `optimize/improve-text-scraping`
 
 ### `refactor`
 Use this branch type for creating structural changes to the code without altering its external behavior.
