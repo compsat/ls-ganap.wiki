@@ -8,6 +8,6 @@
   * _Deleting_ events
   * Approval of org event submissions by an admin
 
-### API Documentation
+### [API Documentation](https://github.com/compsat/ls-ganap/wiki/API-Docs)
 * Events
 * Event Logistics
