@@ -7,3 +7,7 @@
   * _Updating_ events
   * _Deleting_ events
   * Approval of org event submissions by an admin
+
+### API Documentation
+* Events
+* Event Logistics
